@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools — Sunil Bishnoi</title>
+<meta name="description" content="Directory of browser-based tools: Cyberkit security workbench and PassGuard password analyzer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f1115;
+  --panel:#171a21;
+  --line:#2a2f3a;
+  --text:#e8eaef;
+  --muted:#9aa3b2;
+  --accent:#7dd3c7;
+  --accent-dim:rgba(125,211,199,.12);
+  --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+html{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55}
+body{min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit}
+.wrap{width:min(880px,calc(100% - 2.5rem));margin:0 auto}
+header{padding:2.25rem 0 1.5rem;border-bottom:1px solid var(--line)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:.7rem}
+h1{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.lede{margin-top:.75rem;color:var(--muted);max-width:38rem}
+main{flex:1;padding:2rem 0 3rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+.card{
+  display:flex;flex-direction:column;gap:.7rem;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:1.25rem 1.3rem 1.2rem;text-decoration:none;
+  transition:border-color .15s,transform .15s,background .15s;
+}
+.card:hover,.card:focus-visible{border-color:var(--accent);background:#1b2029;transform:translateY(-1px);outline:none}
+.card-top{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem}
+.card h2{font-size:1.15rem;font-weight:600}
+.path{font-family:var(--mono);font-size:.75rem;color:var(--accent)}
+.card p{color:var(--muted);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;padding:.18rem .45rem;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--accent-dim)}
+.go{margin-top:auto;font-size:.88rem;font-weight:500;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:1.1rem 0 1.6rem;color:var(--muted);font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">subdomain · tools</div>
+    <h1>Browser tools directory</h1>
+    <p class="lede">Two client-side utilities hosted here. Open a card to use the tool — nothing is uploaded to a server.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <a class="card" href="/cyberkit.html">
+        <div class="card-top">
+          <h2>Cyberkit</h2>
+          <span class="path">/cyberkit.html</span>
+        </div>
+        <p>Security workbench for hashes, passwords, encoding, CIDR math, HTTP header audits, and JWT inspection.</p>
+        <div class="meta">
+          <span class="tag">hash</span>
+          <span class="tag">password</span>
+          <span class="tag">encode</span>
+          <span class="tag">jwt</span>
+        </div>
+        <div class="go">Open Cyberkit →</div>
+      </a>
+
+      <a class="card" href="/pass_analyzer.html">
+        <div class="card-top">
+          <h2>PassGuard</h2>
+          <span class="path">/pass_analyzer.html</span>
+        </div>
+        <p>Password strength analyzer with entropy, crack-time estimates, charset checks, and a local generator.</p>
+        <div class="meta">
+          <span class="tag">entropy</span>
+          <span class="tag">strength</span>
+          <span class="tag">generator</span>
+        </div>
+        <div class="go">Open PassGuard →</div>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>All computation stays in the browser.</span>
+    <span>2 tools available</span>
+  </div>
+</footer>
+</body>
+</html>

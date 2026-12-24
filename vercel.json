@@ -19,16 +19,6 @@
         }
       ],
       "destination": "/cyberkit.html"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "project4.sunilbishnoi.in"
-        }
-      ],
-      "destination": "/4.html"
     }
   ]
 }
