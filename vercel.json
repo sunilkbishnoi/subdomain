@@ -19,6 +19,14 @@
         }
       ],
       "destination": "/cyberkit.html"
+    },
+    {
+      "source": "/",
+      "destination": "/directory.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/directory.html"
     }
   ]
 }
